@@ -1,0 +1,5 @@
+com\covoiturage\msutilisateur\MsutilisateurApplication.class
+com\covoiturage\msutilisateur\repository\UtilisateurRepository.class
+com\covoiturage\msutilisateur\controller\UtilisateurController.class
+com\covoiturage\msutilisateur\model\Utilisateur.class
+com\covoiturage\msutilisateur\service\UtilisateurService.class
