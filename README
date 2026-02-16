@@ -1,0 +1,21 @@
+# Spring Boot User Service (JWT)
+
+Microservice Spring Boot for user management and authentication using JWT.
+
+## Features
+- User registration & authentication
+- JWT token generation & validation
+- Spring Security configuration
+- REST controllers
+- Service + Repository architecture
+- Maven build
+
+## Tech Stack
+- Java
+- Spring Boot
+- Spring Security
+- JWT
+- Maven
+
+## Run
+./mvnw spring-boot:run
